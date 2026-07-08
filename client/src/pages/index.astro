@@ -1,0 +1,25 @@
+---
+import ChallengeList from '../components/ChallengeList';
+---
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Plataforma de Retos</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      h1 {
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🚀 Plataforma de Retos de Código</h1>
+    <p>Selecciona un reto y envía tu solución.</p>
+    <ChallengeList client:load />
+  </body>
+</html>
